@@ -1201,17 +1201,17 @@ footer ul{list-style:none;padding:0}
       <p>Flat prices, report included, and the report is yours. Tap a tier to load it into the request below.</p>
     </div>
     <div class="price-grid" role="group" aria-label="Assessment tiers">
-      <button class="tier" type="button" aria-pressed="false" data-name="Basic assessment" data-price="599">
+      <button class="tier" type="button" aria-pressed="false" data-name="Basic assessment" data-price="599" data-display-price="$599" data-checkout="https://buy.stripe.com/fZu8wO3SIaQleAFgCt0x207">
         <small>Basic</small><div class="price">$599</div><div class="per">one time</div>
         <p>Essential External. One website or one external IP, top 100 TCP ports, security headers, TLS, and email security review, with an executive summary and prioritized fixes. Signed authorization required.</p>
         <span class="pick">Select Basic</span>
       </button>
-      <button class="tier" type="button" aria-pressed="true" data-name="Standard assessment" data-price="1199">
+      <button class="tier" type="button" aria-pressed="true" data-name="Standard assessment" data-price="1,199" data-display-price="$1,199" data-checkout="https://buy.stripe.com/fZueVcbla5w1gINbi90x208">
         <small>Standard</small><div class="price">$1,199</div><div class="per">one time</div>
         <p>Comprehensive. One website and up to 8 external IPs, top 1,000 TCP and top 100 UDP ports, service and version identification, CVE, CVSS, EPSS, and CISA KEV analysis, manual review, detailed report, POA&amp;M, 30-minute consultation, and client portal access. Signed authorization required.</p>
         <span class="pick">Selected</span>
       </button>
-      <button class="tier" type="button" aria-pressed="false" data-name="Premium assessment" data-price="2499">
+      <button class="tier" type="button" aria-pressed="false" data-name="Premium assessment" data-price="2,499" data-display-price="$2,499" data-checkout="https://buy.stripe.com/cNi6oGcpe7E91NT9a10x209">
         <small>Premium</small><div class="price">$2,499</div><div class="per">one time</div>
         <p>Advanced Attack Surface and Digital Infrastructure. Up to two websites and 16 external IPs, all TCP and top 1,000 UDP ports, website security and quality review including SEO, UX, and accessibility, executive and technical reports, 60-minute consultation, one targeted verification re-scan, and client portal access. Signed authorization required.</p>
         <span class="pick">Select Premium</span>
@@ -1220,11 +1220,11 @@ footer ul{list-style:none;padding:0}
     <div class="addons">
       <div class="addon">
         <div><h3>Re-scan</h3><p>Targeted reassessment of previously identified findings, updated finding status, and a verification report. Signed authorization required.</p></div>
-        <div class="price">$299</div>
+        <div><div class="price">$299</div><a class="btn primary small" href="https://buy.stripe.com/dRm8wO1KA3nTfEJ5XP0x20b">Book Re-scan</a></div>
       </div>
       <div class="addon">
         <div><h3>Quarterly</h3><p>Continuous Vulnerability Management: Q1 baseline, Q2 reassessment, Q3 remediation review, Q4 posture review. Historical tracking, persistent POA&amp;M, quarter-over-quarter comparisons, priority scheduling, relevant critical vulnerability notifications for assessed assets, quarterly consultation, and client portal access. Not 24/7 monitoring or MDR. Signed authorization required for each assessment.</p></div>
-        <div class="price">$399<span> / month</span></div>
+        <div><div class="price">$399<span> / month</span></div><a class="btn primary small" href="https://buy.stripe.com/00wcN4ah68Id8ch3PH0x20a">Start Quarterly</a></div>
       </div>
       <div class="addon">
         <div><h3>Enterprise</h3><p>Larger environments and custom scope, quoted after a scoping conversation. Signed authorization required.</p></div>
@@ -1245,8 +1245,9 @@ footer ul{list-style:none;padding:0}
           <div class="sub-note">Report included. Client owned.</div></div>
           <div class="cost" id="sumPrice">$1,199</div>
         </div>
-        <a class="btn primary" id="mailBtn" href="mailto:hello@offlinetheory.org?subject=REMEDY%20by%20Offline%20Theory%20assessment%20request%3A%20Standard%20assessment%20(%241%2C199)">Email the request <span aria-hidden="true">&#8594;</span></a>
-        <p class="note">This preview opens your mail app with the request drafted. Nothing is booked or charged from this page.</p>
+        <a class="btn primary" id="checkoutBtn" href="https://buy.stripe.com/fZueVcbla5w1gINbi90x208">Book Standard securely <span aria-hidden="true">&#8594;</span></a>
+        <a class="btn ghost" id="mailBtn" href="mailto:hello@offlinetheory.org?subject=REMEDY%20by%20Offline%20Theory%20assessment%20request%3A%20Standard%20assessment%20(%241%2C199)">Email the request instead</a>
+        <p class="note">Secure checkout is handled by Stripe. Payment does not authorize testing: scope, signed authorization, and timing are agreed in writing before any assessment begins.</p>
       </div>
       <div class="panel glass" id="portal">
         <h3>Your findings,<br>under glass.</h3>
@@ -1700,6 +1701,7 @@ footer ul{list-style:none;padding:0}
   var sumName = document.getElementById("sumName");
   var sumPrice = document.getElementById("sumPrice");
   var mailBtn = document.getElementById("mailBtn");
+  var checkoutBtn = document.getElementById("checkoutBtn");
   tiers.forEach(function(tier){
     tier.addEventListener("click", function(){
       tiers.forEach(function(t){
@@ -1711,7 +1713,9 @@ footer ul{list-style:none;padding:0}
       var name = tier.getAttribute("data-name");
       var price = tier.getAttribute("data-price");
       sumName.textContent = name;
-      sumPrice.textContent = "$" + price;
+      sumPrice.textContent = tier.getAttribute("data-display-price");
+      checkoutBtn.href = tier.getAttribute("data-checkout");
+      checkoutBtn.innerHTML = "Book " + tier.querySelector("small").textContent + " securely <span aria-hidden=\"true\">&#8594;</span>";
       var subject = "REMEDY by Offline Theory assessment request: " + name + " ($" + price + ")";
       var body = "Hi, I would like to request a REMEDY " + name.toLowerCase() +
         " ($" + price + ").\n\nOrganization:\nWebsite / scope:\nBest contact:\n\n" +
