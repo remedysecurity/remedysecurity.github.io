@@ -1178,7 +1178,7 @@ footer ul{list-style:none;padding:0}
           <div class="field"><label for="orgField">Organization</label><input id="orgField" required placeholder="Your organization"></div>
           <div class="field"><label for="scopeField">Website or scope</label><input id="scopeField" required placeholder="example.org"></div>
           <div class="field"><label for="tierField">Depth</label>
-            <select id="tierField"><option>Basic, $299</option><option selected>Standard, $399</option><option>Premium, $499</option></select>
+            <select id="tierField"><option>Basic, $599</option><option selected>Standard, $1,199</option><option>Premium, $2,499</option></select>
           </div>
           <div class="sheet-actions">
             <button class="ghost-btn" type="button" id="sheetCancel">Cancel</button>
@@ -1201,30 +1201,34 @@ footer ul{list-style:none;padding:0}
       <p>Flat prices, report included, and the report is yours. Tap a tier to load it into the request below.</p>
     </div>
     <div class="price-grid" role="group" aria-label="Assessment tiers">
-      <button class="tier" type="button" aria-pressed="false" data-name="Basic assessment" data-price="299">
-        <small>Basic</small><div class="price">$299</div><div class="per">one time</div>
-        <p>Core external assessment with a client owned report. The right first look at your public exposure.</p>
+      <button class="tier" type="button" aria-pressed="false" data-name="Basic assessment" data-price="599">
+        <small>Basic</small><div class="price">$599</div><div class="per">one time</div>
+        <p>Essential External. One website or one external IP, top 100 TCP ports, security headers, TLS, and email security review, with an executive summary and prioritized fixes. Signed authorization required.</p>
         <span class="pick">Select Basic</span>
       </button>
-      <button class="tier" type="button" aria-pressed="true" data-name="Standard assessment" data-price="399">
-        <small>Standard</small><div class="price">$399</div><div class="per">one time</div>
-        <p>Deeper external assessment, client owned report, and a remediation roadmap your team can work straight from.</p>
+      <button class="tier" type="button" aria-pressed="true" data-name="Standard assessment" data-price="1199">
+        <small>Standard</small><div class="price">$1,199</div><div class="per">one time</div>
+        <p>Comprehensive. One website and up to 8 external IPs, top 1,000 TCP and top 100 UDP ports, service and version identification, CVE, CVSS, EPSS, and CISA KEV analysis, manual review, detailed report, POA&amp;M, 30-minute consultation, and client portal access. Signed authorization required.</p>
         <span class="pick">Selected</span>
       </button>
-      <button class="tier" type="button" aria-pressed="false" data-name="Premium assessment" data-price="499">
-        <small>Premium</small><div class="price">$499</div><div class="per">one time</div>
-        <p>Full external assessment, client owned report, remediation roadmap, and a re-scan within 30 calendar days of report delivery, subject to valid written authorization.</p>
+      <button class="tier" type="button" aria-pressed="false" data-name="Premium assessment" data-price="2499">
+        <small>Premium</small><div class="price">$2,499</div><div class="per">one time</div>
+        <p>Advanced Attack Surface and Digital Infrastructure. Up to two websites and 16 external IPs, all TCP and top 1,000 UDP ports, website security and quality review including SEO, UX, and accessibility, executive and technical reports, 60-minute consultation, one targeted verification re-scan, and client portal access. Signed authorization required.</p>
         <span class="pick">Select Premium</span>
       </button>
     </div>
     <div class="addons">
       <div class="addon">
-        <div><h3>Re-scan</h3><p>After remediation, a follow up scan to verify the fixes held and nothing new opened up.</p></div>
-        <div class="price">$149</div>
+        <div><h3>Re-scan</h3><p>Targeted reassessment of previously identified findings, updated finding status, and a verification report. Signed authorization required.</p></div>
+        <div class="price">$299</div>
       </div>
       <div class="addon">
-        <div><h3>Quarterly</h3><p>One periodic assessment every three months, four a year. Scheduled checkups, not continuous monitoring.</p></div>
-        <div class="price">$129<span> / month</span></div>
+        <div><h3>Quarterly</h3><p>Continuous Vulnerability Management: Q1 baseline, Q2 reassessment, Q3 remediation review, Q4 posture review. Historical tracking, persistent POA&amp;M, quarter-over-quarter comparisons, priority scheduling, relevant critical vulnerability notifications for assessed assets, quarterly consultation, and client portal access. Not 24/7 monitoring or MDR. Signed authorization required for each assessment.</p></div>
+        <div class="price">$399<span> / month</span></div>
+      </div>
+      <div class="addon">
+        <div><h3>Enterprise</h3><p>Larger environments and custom scope, quoted after a scoping conversation. Signed authorization required.</p></div>
+        <div class="price">Custom</div>
       </div>
     </div>
   </div>
@@ -1239,9 +1243,9 @@ footer ul{list-style:none;padding:0}
         <div class="summary">
           <div><div class="what" id="sumName">Standard assessment</div>
           <div class="sub-note">Report included. Client owned.</div></div>
-          <div class="cost" id="sumPrice">$399</div>
+          <div class="cost" id="sumPrice">$1,199</div>
         </div>
-        <a class="btn primary" id="mailBtn" href="mailto:hello@offlinetheory.org?subject=REMEDY%20by%20Offline%20Theory%20assessment%20request%3A%20Standard%20assessment%20(%24399)">Email the request <span aria-hidden="true">&#8594;</span></a>
+        <a class="btn primary" id="mailBtn" href="mailto:hello@offlinetheory.org?subject=REMEDY%20by%20Offline%20Theory%20assessment%20request%3A%20Standard%20assessment%20(%241%2C199)">Email the request <span aria-hidden="true">&#8594;</span></a>
         <p class="note">This preview opens your mail app with the request drafted. Nothing is booked or charged from this page.</p>
       </div>
       <div class="panel glass" id="portal">
@@ -1268,7 +1272,9 @@ footer ul{list-style:none;padding:0}
           <ul>
             <li>Not a HIPAA compliance assessment.</li>
             <li>Not a PCI ASV scan.</li>
-            <li>Quarterly is periodic, not continuous monitoring.</li>
+            <li>Quarterly is scheduled vulnerability management, not 24/7 monitoring or MDR.</li>
+            <li>Excludes penetration testing, exploitation, denial of service, password attacks, phishing, internal, wireless, source code, and cloud IAM testing.</li>
+            <li>No compliance guarantee.</li>
           </ul>
         </div>
         <div>
