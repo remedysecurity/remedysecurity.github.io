@@ -471,9 +471,9 @@ footer ul{list-style:none;padding:0}
 .page-hero .inner{max-width:1360px;margin:0 auto}
 .page-hero h1{font-size:clamp(56px,8vw,112px);white-space:normal}
 .page-hero p{margin-top:20px;color:#4A525E;line-height:1.7;max-width:640px;font-size:17px}
-.hero-img{animation:heroFloat 9s ease-in-out infinite alternate}
-@keyframes heroFloat{from{transform:scale(.92) translateY(0)}to{transform:scale(.945) translateY(-14px)}}
-@media (max-width:820px){.hero-img{animation:heroFloatM 9s ease-in-out infinite alternate}@keyframes heroFloatM{from{transform:translateY(0)}to{transform:translateY(-10px) scale(1.02)}}}
+.hero-img{inset:auto;right:-3.5%;bottom:-2.5%;width:107%;height:105%;object-position:100% 100%;transform-origin:100% 100%;animation:heroFloat 9s ease-in-out infinite alternate}
+@keyframes heroFloat{from{transform:scale(1.02)}to{transform:scale(1.06) translateY(-8px)}}
+@media (max-width:820px){.hero-img{right:-1%;bottom:-1%;width:102%;height:102%;object-fit:cover;object-position:82% 100%;animation:heroFloatM 9s ease-in-out infinite alternate}@keyframes heroFloatM{from{transform:scale(1.02)}to{transform:scale(1.06) translateY(-6px)}}}
 .dash-frame{border-radius:36px;padding:clamp(10px,1.6vw,18px)}
 .dash-frame img{display:block;width:100%;height:auto;border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .dash-caption{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;margin-top:20px;color:#AEB7C2;font-size:14px;line-height:1.6}
