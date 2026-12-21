@@ -2,12 +2,12 @@
 :root {
   --kd-bg:#f7f7f6;--kd-fg:#111;--kd-muted:#5f6061;--kd-line:#e0e0dd;
   --kd-surface:#fafaf9;--kd-block:#eeedeb;--kd-pressed:#e8e8e5;--kd-inset:#f5f5f3;
-  --kd-red:#9a374e;--kd-blue:#245c8c;--kd-purple:#61438a;--kd-green:#27634f;
+  --kd-red:#9a374e;--kd-blue:#245c8c;--kd-purple:#61438a;--kd-green:#71869a;
 }
 :root.dark {
   --kd-bg:#141312;--kd-fg:#faf9f7;--kd-muted:#a6a3a0;--kd-line:#2f2d2b;
   --kd-surface:#21201e;--kd-block:#191817;--kd-pressed:#302e2b;--kd-inset:#252422;
-  --kd-red:#ef92a1;--kd-blue:#a4caed;--kd-purple:#c4a8ed;--kd-green:#69bf9b;
+  --kd-red:#ef92a1;--kd-blue:#a4caed;--kd-purple:#c4a8ed;--kd-green:#c7d2dc;
 }
 *,*::before,*::after{box-sizing:border-box}
 [hidden]{display:none!important}

@@ -151,7 +151,7 @@
 .kpv-report .kb-report-side small {margin-block:2px}
 .kpv-report .kb-report-side span {white-space:nowrap}
 .kpv-dot {width:6px;height:6px;border-radius:50%;display:inline-block;margin-inline-end:4px}
-.kpv-purple {background:#966df5}.kpv-green {background:#4aa88b}.kpv-blue {background:#2a8ee7}
+.kpv-purple {background:#966df5}.kpv-green {background:#c7d2dc}.kpv-blue {background:#2a8ee7}
 .kpv-report .kb-report-summary {background:color-mix(in srgb,var(--kpe-surface) 55%,var(--kpe-raised));padding-inline:14px}
 .kpv-report-request {font-size:11px;font-weight:550;background:var(--kpe-raised);border:1px solid var(--kpe-edge);border-radius:6px;padding:7px;margin-bottom:10px}
 .kpv-report .kb-report-summary p {background:var(--kpe-raised);margin-top:11px}
