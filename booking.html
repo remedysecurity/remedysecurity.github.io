@@ -6,6 +6,8 @@
 <meta name="color-scheme" content="light">
 <link rel="icon" href="data:,">
 <title>Booking | REMEDY by Offline Theory</title>
+<link rel="canonical" href="https://remedysecure.com/booking.html">
+<meta property="og:url" content="https://remedysecure.com/booking.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -560,8 +562,8 @@ body.dark-page .enter{color:#F8FAFC;border-color:rgba(255,255,255,.55)}
 <section class="band band-carbon"><div class="inner"><div class="split">
 <div class="panel glass"><h3 id="bookTitle">Your assessment.</h3><p>Secure checkout is handled by Stripe. Payment does not authorize testing.</p>
 <div class="summary"><div><div class="what" id="sumName">Standard assessment</div><div class="sub-note">Report included. Client owned.</div></div><div class="cost" id="sumPrice">$1,199</div></div>
-<div class="ctas" style="margin-top:0"><a class="btn primary" id="checkoutBtn" href="https://buy.stripe.com/fZueVcbla5w1gINbi90x208">Book Standard securely <span aria-hidden="true">&#8594;</span></a><a class="btn ghost" id="mailBtn" href="mailto:remedy@offlinetheory.org">Email the request instead</a></div>
-<p class="note">Prefer to talk first? Email remedy@offlinetheory.org with your organization and website. Do not send passwords or sensitive data.</p></div>
+<div class="ctas" style="margin-top:0"><a class="btn primary" id="checkoutBtn" href="https://buy.stripe.com/fZueVcbla5w1gINbi90x208">Book Standard securely <span aria-hidden="true">&#8594;</span></a><a class="btn ghost" id="mailBtn" href="mailto:remedy@remedysecure.com">Email the request instead</a></div>
+<p class="note">Prefer to talk first? Email remedy@remedysecure.com with your organization and website. Do not send passwords or sensitive data.</p></div>
 <div class="panel glass"><h3>Already a client?</h3><p>Your assessments, findings, remediation status, evidence, and reports live in the client portal.</p>
 <div class="summary"><div><div class="what">Client portal</div><div class="sub-note">Log in or request an account.</div></div><div class="cost" style="font-size:26px">Portal</div></div>
 <a class="btn ghost" href="portal.html">Go to Client portal</a></div>
@@ -620,7 +622,7 @@ document.getElementById("sumName").textContent=t.name;document.getElementById("s
 var cb=document.getElementById("checkoutBtn");cb.href=t.checkout;cb.innerHTML="Book "+t.label+" securely <span aria-hidden=\"true\">&#8594;</span>";
 var subject="REMEDY assessment request: "+t.name+" ("+t.price+")";
 var body="Hi, I would like to request a REMEDY "+t.name.toLowerCase()+" ("+t.price+").\n\nOrganization:\nWebsite / scope:\nBest contact:\n\nI understand testing requires explicit written authorization agreed before any work begins.";
-document.getElementById("mailBtn").href="mailto:remedy@offlinetheory.org?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
+document.getElementById("mailBtn").href="mailto:remedy@remedysecure.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
 
 })();
 </script>
