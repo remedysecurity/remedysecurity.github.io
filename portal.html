@@ -191,11 +191,11 @@
           </div>
           <form data-demo-form>
             <label>Email
-              <span class="field"><input disabled type="email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></span>
+              <span class="field"><input type="email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></span>
             </label>
             <label>Password
               <span class="field">
-                <input disabled type="password" name="password" autocomplete="current-password" placeholder="Hosted sign-in pending" required>
+                <input type="password" name="password" autocomplete="off" placeholder="Enter your password" required>
                 <button class="show-btn" type="button" data-show>Show</button>
               </span>
             </label>
@@ -204,7 +204,7 @@
               <button class="link-btn" type="button" data-go="forgot">Forgot password?</button>
             </div>
             <div class="notice show" role="status">Hosted sign-in pending. Do not enter a real password here.</div>
-            <button class="primary" type="submit" disabled aria-disabled="true">Sign in</button>
+            <button class="primary" type="submit">Sign in</button>
             <div class="divider">New to REMEDY</div>
             <button class="secondary" type="button" data-go="signup">Create client account</button>
             <p class="fine">Client accounts are tied to one organization. Team members join by invitation from the organization owner.</p>
@@ -220,22 +220,22 @@
           </div>
           <form data-demo-form>
             <label>Full name
-              <span class="field"><input disabled type="text" name="name" autocomplete="name" placeholder="Your full name" required></span>
+              <span class="field"><input type="text" name="name" autocomplete="name" placeholder="Your full name" required></span>
             </label>
             <label>Business name
-              <span class="field"><input disabled type="text" name="business" autocomplete="organization" placeholder="Your business or organization" required></span>
+              <span class="field"><input type="text" name="business" autocomplete="organization" placeholder="Your business or organization" required></span>
             </label>
             <label>Work email
-              <span class="field"><input disabled type="email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></span>
+              <span class="field"><input type="email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></span>
             </label>
             <label>Create password
               <span class="field">
-                <input disabled type="password" name="password" autocomplete="new-password" placeholder="Account creation pending" minlength="12" required>
+                <input type="password" name="password" autocomplete="off" placeholder="Create a password, 12+ characters" minlength="12" required>
                 <button class="show-btn" type="button" data-show>Show</button>
               </span>
             </label>
             <div class="notice" role="status"></div>
-            <button class="primary" type="submit" disabled aria-disabled="true">Create account</button>
+            <button class="primary" type="submit">Create account</button>
             <p class="fine">Creating an account does not authorize testing. Payment is not authorization.</p>
             <button class="link-btn" type="button" data-go="signin">Already have an account? Sign in</button>
           </form>
@@ -250,10 +250,10 @@
           </div>
           <form data-demo-form>
             <label>Email
-              <span class="field"><input disabled type="email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></span>
+              <span class="field"><input type="email" name="email" autocomplete="email" placeholder="you@yourbusiness.com" required></span>
             </label>
             <div class="notice" role="status"></div>
-            <button class="primary" type="submit" disabled aria-disabled="true">Send reset link</button>
+            <button class="primary" type="submit">Send reset link</button>
             <button class="link-btn" type="button" data-go="signin">Back to sign in</button>
           </form>
         </div>
@@ -287,6 +287,7 @@
       var input = btn.parentElement.querySelector('input');
       var showing = input.type === 'text';
       input.type = showing ? 'password' : 'text';
+      if (showing) { input.removeAttribute('data-password-shown'); } else { input.setAttribute('data-password-shown', 'true'); }
       btn.textContent = showing ? 'Show' : 'Hide';
       input.focus();
     });
@@ -299,6 +300,7 @@
   document.querySelectorAll('[data-demo-form]').forEach(function(form){
     form.addEventListener('submit', function(e){
       e.preventDefault();
+      form.querySelectorAll('input[type="password"], input[data-password-shown]').forEach(function(input){ input.value = ''; });
       var notice = form.querySelector('.notice');
       notice.textContent = 'Hosted sign-in is pending: no account was checked and nothing was sent. Once connected, this one sign in routes admins to the admin console and clients to their workspace.';
       notice.classList.add('show');
