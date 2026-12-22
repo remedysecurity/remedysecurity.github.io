@@ -571,11 +571,11 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
    refraction of whatever passes behind. Not frosted, not Liquid Metal. */
 .enter,.hero-copy .btn.primary,.hero-copy .watch{
   position:relative;isolation:isolate;overflow:hidden;border-radius:999px;
-  background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.02) 46%,rgba(255,255,255,.07))!important;
+  background:linear-gradient(135deg,rgba(185,205,226,.12),rgba(185,205,226,.02) 46%,rgba(255,255,255,.05))!important;
   border:1px solid rgba(255,255,255,.55)!important;
-  -webkit-backdrop-filter:blur(2px) saturate(170%) brightness(1.08);
-  backdrop-filter:blur(2px) saturate(170%) brightness(1.08);
-  backdrop-filter:url(#remedy-liquid-refraction) blur(2px) saturate(170%) brightness(1.08);
+  -webkit-backdrop-filter:blur(1.5px) saturate(160%) brightness(1.01);
+  backdrop-filter:blur(1.5px) saturate(160%) brightness(1.01);
+  backdrop-filter:url(#remedy-liquid-refraction) blur(1.5px) saturate(160%) brightness(1.01);
   box-shadow:
     inset 0 1px 0 rgba(255,255,255,.95),
     inset 0 -1px 0 rgba(255,255,255,.38),
@@ -588,17 +588,17 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .enter::before,.hero-copy .btn.primary::before,.hero-copy .watch::before{
   content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;z-index:-1;
   background:
-    radial-gradient(120% 90% at 18% 0%,rgba(255,255,255,.30),rgba(255,255,255,0) 52%),
-    linear-gradient(180deg,rgba(255,255,255,.20),rgba(255,255,255,.03) 44%,rgba(255,255,255,0) 62%);
+    radial-gradient(120% 90% at 18% 0%,rgba(255,255,255,.12),rgba(255,255,255,0) 52%),
+    linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.01) 44%,rgba(255,255,255,0) 62%);
 }
 .enter::after,.hero-copy .btn.primary::after,.hero-copy .watch::after{
   content:"";position:absolute;inset:1px;border-radius:inherit;pointer-events:none;z-index:-1;
-  background:linear-gradient(0deg,rgba(255,255,255,.26),rgba(255,255,255,0) 42%);
+  background:linear-gradient(0deg,rgba(255,255,255,.08),rgba(255,255,255,0) 42%);
   box-shadow:inset 0 -8px 14px -8px rgba(255,255,255,.75);
 }
 .enter:hover,.hero-copy .btn.primary:hover,.hero-copy .watch:hover{
   transform:translateY(-1px);
-  background:linear-gradient(135deg,rgba(255,255,255,.24),rgba(255,255,255,.06) 46%,rgba(255,255,255,.16))!important;
+  background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.02) 46%,rgba(255,255,255,.06))!important;
 }
 .enter:active,.hero-copy .btn.primary:active,.hero-copy .watch:active{transform:scale(.98)}
 .enter:focus-visible,.hero-copy .btn.primary:focus-visible,.hero-copy .watch:focus-visible{
