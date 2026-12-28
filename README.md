@@ -18,11 +18,12 @@ the current site keeps resolving.
 
 ## Plans
 
-- Basic: $599
-- Standard: $1,199
-- Premium: $2,499
-- Quarterly: $399/month
-- Re-scan: $299
+- Basic: $699
+- Standard: $1,499
+- Premium: $3,199
+- Quarterly: $449/month
+- Re-scan: $399
+- Digital Posture: $799 (gated, no checkout)
 - Enterprise: custom quote
 
 Payment does not authorize testing. Signed authorization and
