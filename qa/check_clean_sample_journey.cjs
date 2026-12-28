@@ -6,11 +6,11 @@ const base=new URL(process.env.KAERU_FIXTURE_ORIGIN || 'http://127.0.0.1:18767')
 assert.ok(['127.0.0.1','localhost'].includes(base.hostname),'Refusing to use a remote target');
 const go=s=>new URL('/Kryft/'+s,base).href;
 const priced=[
- ['Basic','299','5kQ3cugFu4rXakpae50x203'],
- ['Standard','399','8x27sK1KAgaFcsx1Hz0x200'],
- ['Premium','499','6oUdR83SIcYt649cmd0x204'],
- ['Re-scan','149','bJe5kCah61fLgINgCt0x201'],
- ['Quarterly','129','7sYfZgblabUpgIN85X0x202']
+ ['Basic','699','14A00i0Gw6A59gl9a10x20c'],
+ ['Standard','1,499','5kQcN460Q3nT0JPcmd0x20d'],
+ ['Premium','3,199','7sY7sK88Y5w11NT4TL0x20e'],
+ ['Re-scan','399','9B6dR81KA2jP3W1eul0x20g'],
+ ['Quarterly','449','6oU6oGexmf6B3W171T0x20f']
 ];
 async function selected(container,name){
  const hit=container.getByRole('tab',{name:new RegExp(name,'i'),selected:true});
