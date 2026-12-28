@@ -649,8 +649,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <header class="page-hero"><div class="inner"><p class="kicker">Booking</p><h1>Request an assessment.</h1><p>Start with a scoping conversation. Scope, authorization, and timing are agreed in writing before any testing begins.</p></div></header>
 <section class="band band-carbon"><div class="inner"><div class="split">
 <div class="panel glass"><h3 id="bookTitle">Your assessment.</h3><p>Secure checkout is handled by Stripe. Payment does not authorize testing.</p>
-<div class="summary"><div><div class="what" id="sumName">Standard assessment</div><div class="sub-note">Report included. Client owned.</div></div><div class="cost" id="sumPrice">$1,199</div></div>
-<div class="ctas" style="margin-top:0"><a class="btn primary" id="checkoutBtn" href="https://buy.stripe.com/fZueVcbla5w1gINbi90x208">Book Standard securely <span aria-hidden="true">&#8594;</span></a><a class="btn ghost" id="mailBtn" href="mailto:remedy@remedysecure.com">Email the request instead</a></div>
+<div class="summary"><div><div class="what" id="sumName">Standard assessment</div><div class="sub-note">Report included. Client owned.</div></div><div class="cost" id="sumPrice">$1,499</div></div>
+<div class="ctas" style="margin-top:0"><a class="btn primary" id="checkoutBtn" href="https://buy.stripe.com/5kQcN460Q3nT0JPcmd0x20d">Book Standard securely <span aria-hidden="true">&#8594;</span></a><a class="btn ghost" id="mailBtn" href="mailto:remedy@remedysecure.com">Email the request instead</a></div>
 <p class="note">Prefer to talk first? Email remedy@remedysecure.com with your organization and website. Do not send passwords or sensitive data.</p></div>
 <div class="panel glass"><h3>Already a client?</h3><p>Your assessments, findings, remediation status, evidence, and reports live in the client portal.</p>
 <div class="summary"><div><div class="what">Client portal</div><div class="sub-note">Log in or request an account.</div></div><div class="cost" style="font-size:26px">Portal</div></div>
@@ -704,7 +704,7 @@ measure();window.addEventListener("resize",measure);
 function tick(ts){if(last===null)last=ts;var dt=Math.min(ts-last,50);last=ts;offset-=dt*.055;if(offset<=-half)offset+=half;if(offset>0)offset-=half;track.style.transform="translateX("+offset+"px)";var c=window.innerWidth/2,best=null,bd=1e9;words.forEach(function(w){var cc=offset+w.offsetLeft+w.offsetWidth/2,d=Math.abs(cc-c);if(d<bd){bd=d;best=w;}});words.forEach(function(w){w.classList.toggle("solid",w===best);});window.requestAnimationFrame(tick);}
 window.requestAnimationFrame(tick);}
 
-var tiers={basic:{name:"Basic assessment",label:"Basic",price:"$599",checkout:"https://buy.stripe.com/fZu8wO3SIaQleAFgCt0x207"},standard:{name:"Standard assessment",label:"Standard",price:"$1,199",checkout:"https://buy.stripe.com/fZueVcbla5w1gINbi90x208"},premium:{name:"Premium assessment",label:"Premium",price:"$2,499",checkout:"https://buy.stripe.com/cNi6oGcpe7E91NT9a10x209"}};
+var tiers={basic:{name:"Basic assessment",label:"Basic",price:"$699",checkout:"https://buy.stripe.com/14A00i0Gw6A59gl9a10x20c"},standard:{name:"Standard assessment",label:"Standard",price:"$1,499",checkout:"https://buy.stripe.com/5kQcN460Q3nT0JPcmd0x20d"},premium:{name:"Premium assessment",label:"Premium",price:"$3,199",checkout:"https://buy.stripe.com/7sY7sK88Y5w11NT4TL0x20e"}};
 var key=new URLSearchParams(window.location.search).get("tier")||"standard";var t=tiers[key]||tiers.standard;
 document.getElementById("sumName").textContent=t.name;document.getElementById("sumPrice").textContent=t.price;
 var cb=document.getElementById("checkoutBtn");cb.href=t.checkout;cb.innerHTML="Book "+t.label+" securely <span aria-hidden=\"true\">&#8594;</span>";
