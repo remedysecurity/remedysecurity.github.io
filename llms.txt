@@ -1,0 +1,16 @@
+# REMEDY
+
+REMEDY is a vulnerability assessment and remediation verification service based in Flint, Michigan, serving Genesee County in person by appointment and clients remotely where authorized.
+
+Contact: (810) 666-2306, hello@remedysecure.com, https://remedysecure.com/
+Founder: Jamiah McQuiller
+Pricing: Basic $699, Standard $1,499, Premium $3,199, Quarterly $449/month, Re-scan $399. Digital Posture $799 is gated and not yet purchasable.
+Authorization: Approved scope and signed testing authorization are required before testing. Payment never authorizes testing.
+
+- [Vulnerability assessment in Flint, Michigan](https://remedysecure.com/vulnerability-assessment-flint.html): REMEDY provides authorized vulnerability assessment in Flint and Genesee County by appointment, plus remote delivery. Basic $699, Standard $1,499, Premium $3,199.
+- [External vulnerability scanning](https://remedysecure.com/external-vulnerability-scanning.html): Authorized external vulnerability scanning for websites and public IPs, with validated findings and remediation verification.
+- [Remediation verification](https://remedysecure.com/remediation-verification.html): REMEDY verifies fixes with targeted rescans and Proof of Remediation records. Re-scan $399.
+- [POA&M and findings management](https://remedysecure.com/poam.html): REMEDY turns validated findings into a Plan of Action and Milestones with owners, due dates, and verification.
+- [Quarterly vulnerability assessment](https://remedysecure.com/quarterly.html): REMEDY Quarterly is $449 per month for four Standard assessments annually, POA&M tracking, and quarter comparisons.
+- [Frequently asked questions](https://remedysecure.com/faq.html): Cost, timeline, scope, authorization, deliverables, service area, and Digital Posture status for REMEDY.
+- [About the founder](https://remedysecure.com/about.html): Jamiah McQuiller is founder of REMEDY, a Flint, Michigan vulnerability assessment and remediation verification service.
