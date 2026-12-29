@@ -645,7 +645,7 @@ footer .logo img{width:208px;max-width:100%}
 <header class="hero wrap">
   <h1>The fix.</h1>
   <div class="hero-row">
-    <a class="btn btn-white" href="https://buy.stripe.com/14A00i0Gw6A59gl9a10x20c">Get started</a>
+    <a class="btn btn-white" href="https://app.remedysecure.com/signup?service=Basic">Get started</a>
     <a class="btn btn-dark" href="#/contact">Contact sales</a>
     <a class="new-pill" href="#/client-workspace">Client workspace <span aria-hidden="true">→</span></a>
   </div>
@@ -931,7 +931,7 @@ footer .logo img{width:208px;max-width:100%}
 <section class="cta wrap" id="cta">
   <h2 class="reveal">Validate. Remediate.<span class="dim">Verify.</span></h2>
   <div class="row reveal">
-    <a class="btn btn-white" href="https://buy.stripe.com/5kQcN460Q3nT0JPcmd0x20d">Get started</a>
+    <a class="btn btn-white" href="https://app.remedysecure.com/signup?service=Standard">Get started</a>
     <a class="btn btn-dark" href="#/contact">Contact sales</a>
   </div>
 </section>
@@ -1067,12 +1067,12 @@ function visual(kind,title){
  if(kind==="grid")return '<div class="page-visual"><div class="icon-grid" style="margin:0 auto" aria-hidden="true"><i>◍</i><i>▲</i><i>☁</i><i>▣</i><i>✉</i><i>⌘</i><i>▤</i><i class="center"></i><i>✳</i><i>☁</i><i>▱</i><i>✦</i><i>◎</i><i>⌘</i><i>▤</i></div></div>';
  return '<div class="page-visual"><div class="mini" style="margin:0 auto"><div class="mini-head"><b>◎ '+esc(title)+'</b><span>Synthetic example</span></div><h6>Findings</h6><div class="row"><span class="check done">✓</span><span>Email authentication records updated</span></div><div class="row"><span class="check"></span><span>Exposed admin portal <span class="dim">awaiting evidence</span></span></div><div class="row"><span class="check"></span><span>Security headers <span class="dim">in progress</span></span></div></div></div>';
 }
-function cta(){return '<section class="cta"><h2>Validate. Remediate.<span class="dim">Verify.</span></h2><div class="row"><a class="btn btn-white" href="https://buy.stripe.com/7sY7sK88Y5w11NT4TL0x20e">Get started</a><a class="btn btn-dark" href="#/contact">Contact sales</a></div></section>';}
+function cta(){return '<section class="cta"><h2>Validate. Remediate.<span class="dim">Verify.</span></h2><div class="row"><a class="btn btn-white" href="https://app.remedysecure.com/signup?service=Premium">Get started</a><a class="btn btn-dark" href="#/contact">Contact sales</a></div></section>';}
 function renderGeneric(slug){
  var d=PAGES[slug],group=d[0],title=d[1],head=d[2],lede=d[3],feats=d[4],kind=d[5];
  var crumb=group===title?esc(title):esc(group)+' / '+esc(title);
  var html='<div class="page wrap"><p class="crumb"><a href="#/">Home</a> / '+crumb+'</p><h1>'+esc(head)+'</h1><p class="lede">'+esc(lede)+'</p>';
- if(kind!=="form"&&kind!=="auth"&&slug!=="resources")html+='<div class="page-hero-row"><a class="btn btn-white" href="https://buy.stripe.com/6oU6oGexmf6B3W171T0x20f">Get started</a><a class="btn btn-dark" href="#/pricing">See pricing</a></div>';
+ if(kind!=="form"&&kind!=="auth"&&slug!=="resources")html+='<div class="page-hero-row"><a class="btn btn-white" href="https://app.remedysecure.com/signup?service=Quarterly">Get started</a><a class="btn btn-dark" href="#/pricing">See pricing</a></div>';
  if(["list","docs"].indexOf(kind)>=0){
    if(kind==="docs")html+='<div class="search-box"><span aria-hidden="true">⌕</span><input id="pageSearch" type="search" placeholder="Search '+esc(title.toLowerCase())+'…" aria-label="Search '+esc(title)+'"></div>';
    html+='<div class="list-rows" id="pageList">'+feats.map(function(f,i){
@@ -1208,13 +1208,13 @@ function renderContact(){
 function tick(){return TICK;}
 function pricingPage(){
   var plans=[
-   {name:'Basic',href:'https://buy.stripe.com/14A00i0Gw6A59gl9a10x20c',base:699,unit:'one-time',toggle:true,cta:'Get started',
+   {name:'Basic',href:'https://app.remedysecure.com/signup?service=Basic',base:699,unit:'one-time',toggle:true,cta:'Get started',
     feats:['External exposure snapshot','Graded exposure report','Fix list by severity','Re-scan available for $399','Digital Posture proposed · $799, scope being finalized']},
-   {name:'Standard',href:'https://buy.stripe.com/5kQcN460Q3nT0JPcmd0x20d',base:1499,unit:'one-time',toggle:true,cta:'Get started',alt:'Contact sales',white:true,
+   {name:'Standard',href:'https://app.remedysecure.com/signup?service=Standard',base:1499,unit:'one-time',toggle:true,cta:'Get started',alt:'Contact sales',white:true,
     feats:['Everything in Basic +','Up to 8 IPs','CVE enrichment','Evidence pack + POA&M','Re-scan available for $399','Digital Posture proposed · $799, scope being finalized']},
-   {name:'Premium',href:'https://buy.stripe.com/7sY7sK88Y5w11NT4TL0x20e',base:3199,unit:'one-time',toggle:true,cta:'Get started',
+   {name:'Premium',href:'https://app.remedysecure.com/signup?service=Premium',base:3199,unit:'one-time',toggle:true,cta:'Get started',
     feats:['Everything in Standard +','2 websites','16 IPs','Widest authorized scope','Full evidence + readout call','Re-scan available for $399','Digital Posture proposed · $799, scope being finalized']},
-   {name:'Quarterly',href:'https://buy.stripe.com/6oU6oGexmf6B3W171T0x20f',price:'$449',unit:'/month',bill:'Billed monthly',cta:'Get started',
+   {name:'Quarterly',href:'https://app.remedysecure.com/signup?service=Quarterly',price:'$449',unit:'/month',bill:'Billed monthly',cta:'Get started',
     feats:['Quarterly assessment coverage','Ongoing coverage, billed monthly','Re-scan available for $399','Digital Posture proposed · $799, scope being finalized']}
   ];
   function money(n){return '$'+n.toLocaleString('en-US');}
@@ -1279,7 +1279,7 @@ function pricingPage(){
   ];
   var h='<header class="pricing-head wrap"><h1>Pricing</h1></header><div class="wrap">'
     +'<div class="plans">'+cards+'</div>'
-    +'<p class="plan-note"><a href="https://buy.stripe.com/9B6dR81KA2jP3W1eul0x20g">Re-scan is $399</a> and can be added to any one-time assessment. Digital Posture is proposed at $799 and is not sellable until its scope is finalized. Quarterly coverage is $449/month, billed monthly, with the commitment confirmed in the signed agreement. Turnaround for every assessment is confirmed in writing during scoping, before authorization.</p>'
+    +'<p class="plan-note"><a href="https://app.remedysecure.com/signup?service=Re-scan">Re-scan is $399</a> and can be added to any one-time assessment. Digital Posture is proposed at $799 and is not sellable until its scope is finalized. Quarterly coverage is $449/month, billed monthly, with the commitment confirmed in the signed agreement. Turnaround for every assessment is confirmed in writing during scoping, before authorization.</p>'
     +'<div class="trusted"><p>Assessments <b>authorized in writing</b>, every time</p>'
     +'<div class="logo-row" aria-label="Published assessment prices"><span>Basic $699</span><span>Standard $1,499</span><span>Premium $3,199</span><span class="cloud">Quarterly $449/mo</span><span class="serif">Digital Posture $799 proposed</span><span class="lower">Re-scan $399</span></div>'
     +'<a href="#/security">Trust Center &rarr;</a></div>'
