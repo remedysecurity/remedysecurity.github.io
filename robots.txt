@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /portal-dashboard.html
+
+Sitemap: https://remedysecure.com/sitemap.xml

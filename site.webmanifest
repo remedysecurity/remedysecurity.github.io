@@ -1,0 +1,13 @@
+{
+  "name": "REMEDY",
+  "short_name": "REMEDY",
+  "description": "Authorized external security assessment, evidence, remediation tracking, and verified closure.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#08090a",
+  "theme_color": "#08090a",
+  "icons": [
+    {"src": "/assets/favicon.png", "sizes": "1131x1131", "type": "image/png", "purpose": "any"}
+  ]
+}
